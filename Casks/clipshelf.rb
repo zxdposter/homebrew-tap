@@ -1,9 +1,9 @@
 cask "clipshelf" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.14.1"
-  sha256 arm:   "745fb9d74ce858e2c351dffa705311adf44be578014202c6c210008c2c7b10cf",
-         intel: "fab70677910553f7c5671c0dd0e8862a47511d8e428fd585fa586e0e89e00fc5"
+  version "0.16.0"
+  sha256 arm:   "0de9932dcfb8a0027dcfd7431a5dc9b3ca45cdfd47d4ce12a73f6f9b82c5817e",
+         intel: "79c224001183eea8230fa5e598f7c2192cc2be6be364d8b594156b5b6dc3a6a1"
 
   url "https://github.com/zxdposter/ClipShelf/releases/download/v#{version}/ClipShelf-#{version}-macOS-#{arch}.dmg"
   name "ClipShelf"
